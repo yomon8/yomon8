@@ -1,4 +1,4 @@
-[Blog](http://yomon.hatenablog.com/)
+[About](http://yomon.hatenablog.com/about)
 
 [Qiita](https://qiita.com/yomon8)
 
